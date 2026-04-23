@@ -133,6 +133,7 @@ WHERE project_name = ? AND user_id = ?"""
 
 if __name__ == '__main__':
     manager = DB_Manager(DATABASE)
-    manager.default_insert()
-    #протестируй методы здесь
+    #manager.create_tables()
+    #manager.default_insert()
+
 
